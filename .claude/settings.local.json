@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter devices:*)",
+      "Bash(flutter run:*)",
+      "Bash(echo Hot reload via terminal:*)",
+      "Bash(flutter pub:*)",
+      "Bash(flutter analyze:*)",
+      "Bash(flutter create:*)",
+      "Bash(flutter clean:*)",
+      "Bash(echo Hot reload via DevTools not available:*)",
+      "Bash(curl:*)"
+    ]
+  }
+}
